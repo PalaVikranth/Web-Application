@@ -1,1 +1,1 @@
-static Web Application
+Static Web Application
